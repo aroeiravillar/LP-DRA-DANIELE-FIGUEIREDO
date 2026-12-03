@@ -5,6 +5,9 @@ date: 2026-12-03
 category: "Emagrecimento"
 author: "Dra. Daniele Oliveira Figueiredo"
 reading_time: 7
+image: "/assets/caneta-alcool.webp"
+image_alt: "Grupo de amigas brindando com taças em uma confraternização de fim de ano"
+image_position: "center 35%"
 keywords: "caneta emagrecedora e álcool, pode beber usando caneta emagrecedora, tirzepatida e álcool, semaglutida e álcool, bebida alcoólica e caneta emagrecedora, caneta emagrecedora nas festas, nutróloga online"
 faq:
   - question: "Quem usa caneta emagrecedora pode beber?"
